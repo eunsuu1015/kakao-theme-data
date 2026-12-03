@@ -1,6 +1,180 @@
 {
   "playstore": [  
 {
+      "title": "시트 빨강 테마",
+      "image": "images/sheet_red.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.red"
+    },
+{
+      "title": "시트 주황 테마",
+      "image": "images/sheet_orange.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.orange"
+    },
+{
+      "title": "시트 갈색 테마",
+      "image": "images/sheet_brown.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.brown"
+    },
+{
+      "title": "시트 올리브 테마",
+      "image": "images/sheet_olive.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.olive"
+    },
+{
+      "title": "시트 에메랄드 테마",
+      "image": "images/sheet_emerald.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.emerald"
+    },
+{
+      "title": "시트 분홍 테마",
+      "image": "images/sheet_pink.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pink"
+    },
+{
+      "title": "시트 그레이 테마",
+      "image": "images/sheet_gray.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.gray"
+    },
+{
+      "title": "시트 파스텔로즈 테마",
+      "image": "images/sheet_pastelrose.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelrose"
+    },
+{
+      "title": "시트 파스텔베이지 테마",
+      "image": "images/sheet_pastelbeige.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelbeige"
+    },
+{
+      "title": "시트 파스텔노랑 테마",
+      "image": "images/sheet_pastelyellow.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelyellow"
+    },
+{
+      "title": "시트 파스텔연두 테마",
+      "image": "images/sheet_pastellime.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastellime"
+    },
+{
+      "title": "시트 파스텔민트 테마",
+      "image": "images/sheet_pastelmint.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelmint"
+    },
+{
+      "title": "시트 파스텔하늘 테마",
+      "image": "images/sheet_pastelsky.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelsky"
+    },
+{
+      "title": "시트 파스텔블루 테마",
+      "image": "images/sheet_pastelblue.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelblue"
+    },
+{
+      "title": "시트 파스텔라벤더 테마",
+      "image": "images/sheet_pastellavender.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastellavender"
+    },
+{
+      "title": "시트 파스텔분홍 테마",
+      "image": "images/sheet_pastelpink.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelpink"
+    },
+{
+      "title": "삐뚤빼뚤 딥 블루 테마",
+      "image": "images/crooked_deep_blue.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deepblue"
+    },
+{
+      "title": "삐뚤빼뚤 딥 틸 테마",
+      "image": "images/crooked_deep_teal.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deepteal"
+    },
+{
+      "title": "삐뚤빼뚤 딥 올리브 테마",
+      "image": "images/crooked_deep_olive.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deepolive"
+    },
+{
+      "title": "삐뚤빼뚤 딥 머스타드 테마",
+      "image": "images/crooked_deep_mustard.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deepmustard"
+    },
+{
+      "title": "삐뚤빼뚤 딥 오렌지 테마",
+      "image": "images/crooked_deep_orange.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deeporange"
+    },
+{
+      "title": "삐뚤빼뚤 딥 브라운 테마",
+      "image": "images/crooked_deep_brown.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deepbrown"
+    },
+{
+      "title": "삐뚤빼뚤 딥 와인 테마",
+      "image": "images/crooked_deep_wine.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deepwine"
+    },
+{
+      "title": "삐뚤빼뚤 딥 핑크 테마",
+      "image": "images/crooked_deep_pink.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deeppink"
+    },
+{
+      "title": "삐뚤빼뚤 딥 차콜 테마",
+      "image": "images/crooked_deep_charcoal.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.deepcharcoal"
+    },
+{
+      "title": "시트 화이트 테마",
+      "image": "images/sheet_white.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.white"
+    },
+{
+      "title": "시트 파스텔복숭아 테마",
+      "image": "images/sheet_pastelpeach.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.pastelpeach"
+    },
+{
+      "title": "시트 연보라 테마",
+      "image": "images/sheet_lightpurple.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.lightpurple"
+    },
+{
+      "title": "시트 블랙 테마",
+      "image": "images/sheet_black.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.black"
+    },
+{
+      "title": "시트 초록 테마",
+      "image": "images/sheet_green.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.green"
+    },
+{
+      "title": "시트 파랑 테마",
+      "image": "images/sheet_blue.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.sheet.blue"
+    },
+{
+      "title": "Brown Check 테마",
+      "image": "images/brown_check.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.brown.check"
+    },
+{
+      "title": "자개 테마",
+      "image": "images/nacre.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.etc.nacre"
+    },
+{
+      "title": "고요한 강 테마",
+      "image": "images/image_calmriverside.png",
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.image.calmriverside"
+    },
+
+
+
+    
+{
       "title": "반네온 5 테마",
       "image": "images/halfneon5.png",
       "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.halfneon.greenblue"
@@ -163,7 +337,7 @@
     {
       "title": "삐뚤빼뚤 연두 테마",
       "image": "images/crooked_lightgreen.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.green"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.lightgreen"
     },
     {
       "title": "삐뚤빼뚤 하늘 테마",
@@ -198,7 +372,7 @@
     {
       "title": "삐뚤빼뚤 체리쥬빌레 테마",
       "image": "images/crooked_lavender.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.cherryjubilee"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.lavender.charcoal"
     },
     {
       "title": "삐뚤빼뚤 네이비 테마",
@@ -218,7 +392,7 @@
     {
       "title": "삐뚤빼뚤 올블랙 테마",
       "image": "images/crooked_allblack.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.allblack"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked.allbalck"
     },
     {
       "title": "삐뚤빼뚤 파스텔하늘 테마",
@@ -233,7 +407,7 @@
     {
       "title": "삐뚤빼뚤2 파스텔 분홍 테마",
       "image": "images/crooked2_pink.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked2.pastelpink"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked2.patelpink"
     },
     {
       "title": "삐뚤빼뚤2 파스텔 주황 테마",
@@ -258,12 +432,12 @@
     {
       "title": "삐뚤빼뚤2 파스텔 보라 테마",
       "image": "images/crooked2_purple.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked2.pastelpurple"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.crooked2.patelpurple"
     },
     {
       "title": "흰색 테마",
       "image": "images/simple_white.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.whitetheme"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.white"
     },
     {
       "title": "흰 분홍 테마",
@@ -278,7 +452,7 @@
     {
       "title": "파랑 테마",
       "image": "images/simple_blue.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.bluetheme"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.blue"
     },
     {
       "title": "노랑 테마",
@@ -323,7 +497,7 @@
     {
       "title": "핑크 테마 Ver.2",
       "image": "images/pink_ver2.png",
-      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.kakao.theme.pinkver2"
+      "url": "https://play.google.com/store/apps/details?id=com.tistory.es1015.theme.pink.ver2"
     },
     {
       "title": "다크블루 테마 Ver.2",
@@ -347,6 +521,41 @@
 
 
   "blog": [       
+{
+      "title": "먼작귀 쿠리만쥬 1",
+      "image": "images/chiikawa_kurimanju1.png",
+      "url": "https://blog.naver.com/0062dmstn/224501721267"
+    },
+{
+      "title": "먼작귀 쿠리만쥬 2",
+      "image": "images/chiikawa_kurimanju2.png",
+      "url": "https://blog.naver.com/0062dmstn/224501721267"
+    },
+{
+      "title": "먼작귀 쿠리만쥬 3",
+      "image": "images/chiikawa_kurimanju3.png",
+      "url": "https://blog.naver.com/0062dmstn/224501721267"
+    },
+{
+      "title": "먼작귀 카니",
+      "image": "images/chiikawa_kani1.png",
+      "url": "https://blog.naver.com/0062dmstn/224491905260"
+    },
+{
+      "title": "먼작귀 트리 우사기 1",
+      "image": "images/usagi_tree1.png",
+      "url": "https://blog.naver.com/0062dmstn/224482204743"
+    },
+{
+      "title": "먼작귀 트리 우사기 2",
+      "image": "images/usagi_tree2.png",
+      "url": "https://blog.naver.com/0062dmstn/224482204743"
+    },
+{
+      "title": "먼작귀 트리 우사기 3",
+      "image": "images/usagi_tree3.png",
+      "url": "https://blog.naver.com/0062dmstn/224482204743"
+    },
  {
       "title": "먼작귀 갑옷시사",
       "image": "images/chiikawa_shisa.png",
